@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.24)
+project(RGBDObjectPose LANGUAGES CXX)
+add_library(objectpose_geometry SHARED native/geometry.cpp)
+target_compile_features(objectpose_geometry PRIVATE cxx_std_17)
+set_target_properties(objectpose_geometry PROPERTIES WINDOWS_EXPORT_ALL_SYMBOLS ON)
